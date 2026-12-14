@@ -1,0 +1,21 @@
+{
+  "name": "@previa/core",
+  "version": "9.0.0-rc.1",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "esbuild src/simple.ts --bundle --minify --outfile=calculator.js"
+  },
+  "dependencies": {
+    "hash-wasm": "4.12.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "esbuild": "^0.27.2",
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.1"
+  }
+}
